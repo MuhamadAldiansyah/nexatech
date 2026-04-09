@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXATECH | Jasa Pembuatan Website Profesional & Modern</title>
+    <meta name="description" content="NEXATECH menyediakan layanan pembuatan website berkualitas tinggi dengan desain modern, cepat, dan responsif. Solusi digital terbaik untuk bisnis Anda.">
+    
+    <!-- Google Fonts: Outfit & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="nexa-icon">⬢</span>
+                <span class="logo-text">NEXA<span class="text-accent">TECH</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact" class="btn btn-primary-outline">Konsultasi Gratis</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">Professional Web Agency</div>
+                <h1>Solusi <span class="text-gradient">Website Premium</span> Untuk Bisnis Anda</h1>
+                <p>NEXATECH membangun identitas digital yang memukau, cepat, dan berorientasi pada hasil. Tingkatkan kredibilitas bisnis Anda sekarang.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Mulai Proyek</a>
+                    <a href="#services" class="btn btn-secondary">Lihat Layanan</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Proyek Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">99%</span>
+                        <span class="stat-label">Kepuasan Klien</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hexagon-container">
+                    <div class="hexagon-main">
+                        <img src="assets/hero-bg.png" alt="Nexatech Visual" id="hero-img">
+                    </div>
+                    <div class="floating-nexa h-1"></div>
+                    <div class="floating-nexa h-2"></div>
+                    <div class="floating-nexa h-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Layanan Unggulan Kami</h2>
+                <p>Kami menghadirkan teknologi terbaru untuk memastikan website Anda unggul dalam kompetisi digital.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item glass reveal">
+                    <div class="icon-box cyan">
+                        <i data-lucide="layout"></i>
+                    </div>
+                    <h3>Custom Web Design</h3>
+                    <p>Desain UI/UX eksklusif yang menyesuaikan dengan brand identity Anda. Unik, elegan, dan fungsional.</p>
+                </div>
+                <div class="bento-item glass reveal">
+                    <div class="icon-box indigo">
+                        <i data-lucide="shopping-bag"></i>
+                    </div>
+                    <h3>E-Commerce</h3>
+                    <p>Tingkatkan penjualan dengan toko online yang memiliki navigasi cerdas dan sistem pembayaran yang aman.</p>
+                </div>
+                <div class="bento-item glass reveal">
+                    <div class="icon-box purple">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>High Performance</h3>
+                    <p>Optimasi kecepatan loading (Core Web Vitals) untuk pengalaman pengguna terbaik dan SEO yang lebih baik.</p>
+                </div>
+                <div class="bento-item glass reveal">
+                    <div class="icon-box cyan">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>Perlindungan keamanan tingkat lanjut dan pemeliharaan server berkala agar website Anda tetap stabil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Karya Terbaik Kami</h2>
+                <p>Jelajahi beberapa proyek unggulan yang telah kami selesaikan dengan standar kualitas tertinggi.</p>
+            </div>
+            <div class="portfolio-slider-wrapper">
+                <button class="slider-btn prev-btn" id="prevPortfolio"><i data-lucide="chevron-left"></i></button>
+                <div class="portfolio-grid slider-track" id="portfolioSlider">
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-saas.png" alt="SaaS Dashboard Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Nexus Cloud Analytics</h3>
+                            <p>SaaS Application & Dashboard Design</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-ecommerce.png" alt="E-Commerce Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Vogue Fashion Hub</h3>
+                            <p>Premium E-Commerce Platform</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-corporate.png" alt="Corporate Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Global Tech Solutions</h3>
+                            <p>Corporate Enterprise Website</p>
+                        </div>
+                    </div>
+                    <!-- New Projects -->
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-fintech.png" alt="Fintech Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>NexGen Fintech</h3>
+                            <p>Crypto & Wallet Dashboard</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-landing.png" alt="Landing Page Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Aura Creative Agency</h3>
+                            <p>Ultra Modern Landing Page</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-card glass reveal">
+                        <div class="portfolio-img">
+                            <img src="assets/portfolio-app.png" alt="Mobile App Project">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>CoreFit Tracker</h3>
+                            <p>Fitness & Health Mobile App</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next-btn" id="nextPortfolio"><i data-lucide="chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding bg-slate-900/40">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Apa Kata Klien Kami?</h2>
+                <p>Kepuasan klien adalah prioritas utama kami. Berikut adalah pengalaman mereka bekerja bersama NEXATECH.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass reveal">
+                    <div class="stars">
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                    </div>
+                    <p class="testi-text">"Layanan NEXATECH sangat luar biasa. Website bisnis saya sekarang terlihat jauh lebih profesional dan konversi penjualan naik signifikan!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">RK</div>
+                        <div>
+                            <h4>Reza Kurniawan</h4>
+                            <p>CEO, Creative Agency</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass reveal">
+                    <div class="stars">
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                    </div>
+                    <p class="testi-text">"Tim yang sangat responsif dan ahli di bidangnya. Mereka berhasil mewujudkan visi saya ke dalam platform e-commerce yang sangat handal."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">SP</div>
+                        <div>
+                            <h4>Sari Putri</h4>
+                            <p>Founder, Fashion Hub</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card glass reveal">
+                    <div class="stars">
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                        <i data-lucide="star" class="fill"></i>
+                    </div>
+                    <p class="testi-text">"Website buatan NEXATECH sangat cepat dan SEO-friendly. Sangat direkomendasikan untuk siapa saja yang ingin serius di dunia digital."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">AM</div>
+                        <div>
+                            <h4>Antoni Mulia</h4>
+                            <p>Operations Manager, Tech Corp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & CTA Section -->
+    <section id="contact" class="cta-section section-padding">
+        <div class="container">
+            <div class="cta-card glass reveal">
+                <div class="cta-content">
+                    <h2>Siap Bertransformasi Digital?</h2>
+                    <p>Konsultasikan ide Anda bersama tim ahli kami dan dapatkan penawaran harga spesial sesuai kebutuhan bisnis Anda.</p>
+                    <div class="cta-btns">
+                        <a href="https://wa.me/6287822421207?text=saya%20mau%20pesan%20jasa%20pembuatan%20website" class="btn btn-whatsapp">
+                            <i data-lucide="phone"></i> WhatsApp Kami
+                        </a>
+                        <a href="mailto:hello@nexatech.id" class="btn btn-secondary">
+                             Kirim Email
+                        </a>
+                    </div>
+                </div>
+                <div class="cta-decoration">
+                    <div class="deco-hexagon"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="nexa-icon">⬢</span>
+                    <span class="logo-text">NEXA<span class="text-accent">TECH</span></span>
+                </div>
+                <p>Penyedia jasa pembuatan website modern nomor satu yang mengutamakan kualitas, inovasi, dan hasil nyata.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak Kami</h4>
+                <p>Jakarta, Indonesia</p>
+                <p>hello@nexatech.id</p>
+                <p>+62 878 2242 1207</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 NEXATECH Indonesia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6287822421207?text=saya%20mau%20pesan%20jasa%20pembuatan%20website" class="wa-floating" id="waFloating">
+        <i data-lucide="phone"></i>
+        <span>Chat Kami</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
